@@ -1,5 +1,5 @@
 # EasyFramework
- ![](https://img.shields.io/github/license/JomiXedYu/JxCode.CoreLib?style=for-the-badge)
+[![MIT 许可证](https://img.shields.io/github/license/TudouSuperman/EasyFramework?style=for-the-badge)](LICENSE)
 
 Unity 开发库，每个模块可独立使用。
 
